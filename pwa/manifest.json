@@ -1,0 +1,11 @@
+{
+  "name": "VAMAN",
+  "short_name": "VAMAN",
+  "description": "Your Personal AI Family Assistant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f14",
+  "theme_color": "#00e5ff"
+}
