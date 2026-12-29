@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f14">
+  <title>VAMAN</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1>VAMAN</h1>
+    <p>Your Personal AI Family Assistant</p>
+  </header>
+
+  <main>
+    <section class="assistant-card">
+      <div class="assistant-orb"></div>
+      <h2>Welcome to VAMAN</h2>
+      <p id="status" class="status">VAMAN is ready</p>
+      <button id="startButton">Activate VAMAN</button>
+      <button id="stopButton">Deactivate</button>
+    </section>
+
+    <section class="assistant-card" style="margin-top:20px;">
+      <h2>Command Center</h2>
+      <input type="text" id="commandInput"
+        placeholder="Type your command..."
+        style="width:90%; padding:12px; margin:15px 0;">
+      <button id="sendButton">Send Command</button>
+      <p id="response">Waiting for your command...</p>
+    </section>
+  </main>
+
+  <footer>VAMAN | Personal Assistant</footer>
+
+  <script src="./script.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+          .catch(error => console.error("Service Worker:", error));
+      });
+    }
+  </script>
+</body>
+</html>
