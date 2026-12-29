@@ -1,0 +1,81 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0f14;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  padding: 22px;
+  text-align: center;
+  border-bottom: 1px solid #1d2935;
+}
+
+header h1 {
+  color: #00e5ff;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+header p {
+  color: #9ba9b8;
+  margin-top: 8px;
+}
+
+main {
+  max-width: 700px;
+  margin: auto;
+  padding: 24px 18px;
+}
+
+.assistant-card {
+  background: #111923;
+  border: 1px solid #203343;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+}
+
+.assistant-orb {
+  width: 120px;
+  height: 120px;
+  margin: 10px auto 22px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #00e5ff, #07516a 60%, #111923);
+  box-shadow: 0 0 35px #00e5ff55;
+}
+
+button {
+  background: #00cfe8;
+  color: #001014;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 20px;
+  margin: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.status {
+  color: #8da3b5;
+  margin: 15px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #718394;
+  font-size: 12px;
+}
